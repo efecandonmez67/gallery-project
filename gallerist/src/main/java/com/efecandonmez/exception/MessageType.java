@@ -1,0 +1,28 @@
+package com.efecandonmez.exception;
+
+import lombok.Getter;
+
+@Getter
+public enum MessageType {
+
+	NO_RECORD_EXIST("1", "KAYIT BULUNAMADI"),
+	TOKEN_IS_EXPIRED("2", "TOKEN'IN SURESI BİTMİŞTİR"),
+	USERNAME_OR_PASSWORD_INVALID("3", "KULLANICI ADI VEYA ŞİFRE HATALI"),
+	USERNAME_NOT_FOUND("4", "USERNAME BULUNAMADI"),
+	REFRESH_TOKEN_NOT_FOUND("5", "REFRESH TOKEN BULUNAMADI"),
+	REFRESH_TOKEN_IS_EXPIRED("6", "REFRESH TOKEN'IN SURESI BITMISTIR"),
+	CURRENCY_RATES_IS_OCCURED("7", "DÖVİZ KURU ALINAMADI"),
+	CUSTOMER_AMOUNT_IS_NOT_ENOUGH("8", "MÜŞTERİNİN PARASI YETERLİ DEĞİL"),
+	CAR_STATUS_IS_ALREADY_SALED("9", "ARABA ZATEN SATILMIŞ"),
+	INVALID_CURRENCY_TYPE("10", "PARA BIRIMINDE HATA OLUŞTU"),
+	GENERAL_EXCEPTION("9999", "GENEL BİR HATA OLUŞTU");
+	
+	private String code;
+	
+	private String message;
+	
+	MessageType(String code, String message) {
+		this.code=code;
+		this.message=message;
+	}
+}

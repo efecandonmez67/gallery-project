@@ -1,0 +1,9 @@
+package com.efecandonmez.service;
+
+import com.efecandonmez.dto.CurrencyRatesResponse;
+
+public interface ICurrencyRatesService {
+	
+	public CurrencyRatesResponse getCurrencyRates(String startDate, String endDate);
+
+}
